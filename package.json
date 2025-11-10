@@ -44,5 +44,8 @@
     "speakeasy": "^2.0.0",
     "trim-request": "^1.0.6",
     "web3": "^4.14.0"
+  },
+  "devDependencies": {
+    "pm2": "^6.0.13"
   }
 }
